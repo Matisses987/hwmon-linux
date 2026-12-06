@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.hwmon" path="/org/gnome/shell/extensions/hwmon/">
+    <key name="refresh-interval" type="u">
+      <default>2</default>
+      <range min="1" max="30"/>
+      <summary>刷新间隔（秒）</summary>
+    </key>
+    <key name="show-power" type="b">
+      <default>true</default>
+      <summary>顶栏显示整机功耗</summary>
+    </key>
+    <key name="show-cpu-freq" type="b">
+      <default>true</default>
+      <summary>顶栏显示 CPU 平均频率</summary>
+    </key>
+    <key name="show-cpu-load" type="b">
+      <default>false</default>
+      <summary>顶栏显示 CPU 占用</summary>
+    </key>
+    <key name="show-temp" type="b">
+      <default>false</default>
+      <summary>顶栏显示 CPU 温度</summary>
+    </key>
+    <key name="show-gpu" type="b">
+      <default>false</default>
+      <summary>顶栏显示 GPU 占用</summary>
+    </key>
+    <key name="show-icon" type="b">
+      <default>true</default>
+      <summary>显示前置图标</summary>
+    </key>
+    <key name="panel-position" type="s">
+      <default>'right'</default>
+      <summary>顶栏位置</summary>
+    </key>
+    <key name="show-graph" type="b">
+      <default>true</default>
+      <summary>弹窗中显示功耗曲线</summary>
+    </key>
+  </schema>
+</schemalist>

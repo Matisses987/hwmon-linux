@@ -1,0 +1,13 @@
+[Unit]
+Description=Make RAPL energy counters readable for unprivileged monitoring tools
+After=sysinit.target
+DefaultDependencies=no
+ConditionPathExists=/sys/class/powercap
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/bin/sh -c 'chmod 0444 /sys/class/powercap/intel-rapl:*/energy_uj /sys/class/powercap/intel-rapl:*/*/energy_uj 2>/dev/null || true'
+
+[Install]
+WantedBy=sysinit.target

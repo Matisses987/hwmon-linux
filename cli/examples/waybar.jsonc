@@ -1,0 +1,13 @@
+// ~/.config/waybar/config.jsonc —— 加入 modules-right
+{
+  "modules-right": ["cpu", "memory", "custom/hwmon", "battery"],
+
+  "custom/hwmon": {
+    "exec": "~/.local/share/hwmon/hwmon.py -f waybar",
+    "interval": 2,
+    "return-type": "json",
+    "format": "{}",
+    "tooltip": true,
+    "on-click": "~/.local/share/hwmon/hwmon.py -f plain"
+  }
+}

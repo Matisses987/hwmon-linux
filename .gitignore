@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.gschema.compiled
+gnome-extension/hwmon@local/schemas/gschemas.compiled
+.DS_Store
+*.zip

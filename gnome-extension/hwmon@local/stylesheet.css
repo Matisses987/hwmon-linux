@@ -1,0 +1,50 @@
+/* 全部使用主题继承色，浅色 / 深色主题都不会出现白字白底 */
+
+.hwmon-panel {
+    spacing: 5px;
+}
+
+.hwmon-panel-label {
+    font-feature-settings: "tnum";
+    font-variant-numeric: tabular-nums;
+}
+
+.hwmon-panel-main {
+    font-weight: 600;
+}
+
+.hwmon-panel-sub {
+    font-size: 0.92em;
+}
+
+.hwmon-row {
+    spacing: 10px;
+    min-width: 330px;
+}
+
+.hwmon-row-icon {
+    icon-size: 14px;
+    margin-right: 2px;
+}
+
+.hwmon-row-value {
+    font-feature-settings: "tnum";
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+}
+
+.hwmon-graph-item {
+    padding: 0;
+    margin: 0;
+}
+
+.hwmon-graph {
+    border-radius: 8px;
+    margin: 4px 6px 2px 6px;
+}
+
+.hwmon-caption {
+    font-size: 0.85em;
+    padding-top: 0;
+    padding-bottom: 2px;
+}
